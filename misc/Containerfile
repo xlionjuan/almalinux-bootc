@@ -1,4 +1,4 @@
-FROM ghcr.io/xlionjuan/almalinux-bootc:base@sha256:c6a6b3c6014e74e179d1515068696d0f8570e0b1e1553d81812cfa485c4fc785
+FROM ghcr.io/xlionjuan/almalinux-bootc:base@sha256:d27baa11766d463cdf66dfed0f93782f26e5818e4d1101265f548e8572fc89dd
 
 COPY build.sh /tmp/build.sh
 
